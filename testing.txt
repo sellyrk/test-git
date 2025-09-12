@@ -1,2 +1,3 @@
 testing git well
-LLM (Large Language Model) adalah jenis kecerdasan buatan (AI) yang sangat besar, dilatih pada kumpulan data teks yang masif, untuk memahami, memproses, dan menghasilkan bahasa manusia secara alami
+LLM (Large Language Model) adalah jenis AI yang sangat besar, dilatih pada kumpulan data teks yang masif, untuk memahami, memproses, dan menghasilkan bahasa manusia secara alami.
+RAG (Retrieval-Augmented Generation) adalah kerangka kerja kecerdasan buatan (AI) yang menggabungkan kemampuan pengambilan informasi dari sumber eksternal dengan model bahasa besar (LLM) untuk menghasilkan respons yang lebih akurat, relevan, dan berdasarkan fakta.
