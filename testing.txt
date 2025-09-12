@@ -1,1 +1,2 @@
 testing git well
+LLM (Large Language Model) adalah jenis kecerdasan buatan (AI) yang sangat besar, dilatih pada kumpulan data teks yang masif, untuk memahami, memproses, dan menghasilkan bahasa manusia secara alami
